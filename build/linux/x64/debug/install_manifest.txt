@@ -1,0 +1,14 @@
+/home/ziad/Ziad's Stuff/Coding/Dart - Flutter/Flutter_Diploma/Flutter Projects/app4_api/api_app/build/linux/x64/debug/bundle/api_app
+/home/ziad/Ziad's Stuff/Coding/Dart - Flutter/Flutter_Diploma/Flutter Projects/app4_api/api_app/build/linux/x64/debug/bundle/data/icudtl.dat
+/home/ziad/Ziad's Stuff/Coding/Dart - Flutter/Flutter_Diploma/Flutter Projects/app4_api/api_app/build/linux/x64/debug/bundle/lib/libflutter_linux_gtk.so
+/home/ziad/Ziad's Stuff/Coding/Dart - Flutter/Flutter_Diploma/Flutter Projects/app4_api/api_app/build/linux/x64/debug/bundle/data/flutter_assets/AssetManifest.bin.json
+/home/ziad/Ziad's Stuff/Coding/Dart - Flutter/Flutter_Diploma/Flutter Projects/app4_api/api_app/build/linux/x64/debug/bundle/data/flutter_assets/shaders/ink_sparkle.frag
+/home/ziad/Ziad's Stuff/Coding/Dart - Flutter/Flutter_Diploma/Flutter Projects/app4_api/api_app/build/linux/x64/debug/bundle/data/flutter_assets/packages/cupertino_icons/assets/CupertinoIcons.ttf
+/home/ziad/Ziad's Stuff/Coding/Dart - Flutter/Flutter_Diploma/Flutter Projects/app4_api/api_app/build/linux/x64/debug/bundle/data/flutter_assets/fonts/MaterialIcons-Regular.otf
+/home/ziad/Ziad's Stuff/Coding/Dart - Flutter/Flutter_Diploma/Flutter Projects/app4_api/api_app/build/linux/x64/debug/bundle/data/flutter_assets/NOTICES
+/home/ziad/Ziad's Stuff/Coding/Dart - Flutter/Flutter_Diploma/Flutter Projects/app4_api/api_app/build/linux/x64/debug/bundle/data/flutter_assets/NOTICES.Z
+/home/ziad/Ziad's Stuff/Coding/Dart - Flutter/Flutter_Diploma/Flutter Projects/app4_api/api_app/build/linux/x64/debug/bundle/data/flutter_assets/AssetManifest.bin
+/home/ziad/Ziad's Stuff/Coding/Dart - Flutter/Flutter_Diploma/Flutter Projects/app4_api/api_app/build/linux/x64/debug/bundle/data/flutter_assets/version.json
+/home/ziad/Ziad's Stuff/Coding/Dart - Flutter/Flutter_Diploma/Flutter Projects/app4_api/api_app/build/linux/x64/debug/bundle/data/flutter_assets/AssetManifest.json
+/home/ziad/Ziad's Stuff/Coding/Dart - Flutter/Flutter_Diploma/Flutter Projects/app4_api/api_app/build/linux/x64/debug/bundle/data/flutter_assets/kernel_blob.bin
+/home/ziad/Ziad's Stuff/Coding/Dart - Flutter/Flutter_Diploma/Flutter Projects/app4_api/api_app/build/linux/x64/debug/bundle/data/flutter_assets/FontManifest.json

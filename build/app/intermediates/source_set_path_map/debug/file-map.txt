@@ -1,0 +1,27 @@
+com.example.api_app-jetified-lifecycle-livedata-core-ktx-2.7.0-0 /home/ziad/.gradle/caches/8.9/transforms/0432d9b6cc6bd85da652b6328ae6e24c/transformed/jetified-lifecycle-livedata-core-ktx-2.7.0/res
+com.example.api_app-lifecycle-runtime-2.7.0-1 /home/ziad/.gradle/caches/8.9/transforms/229e0bd46eb6cc3a21dad7a0d493576a/transformed/lifecycle-runtime-2.7.0/res
+com.example.api_app-jetified-activity-1.8.1-2 /home/ziad/.gradle/caches/8.9/transforms/25473522a710906242d9d35845429a42/transformed/jetified-activity-1.8.1/res
+com.example.api_app-fragment-1.7.1-3 /home/ziad/.gradle/caches/8.9/transforms/31c4c26b0b2e8202e501ddbe1773e59b/transformed/fragment-1.7.1/res
+com.example.api_app-lifecycle-livedata-2.7.0-4 /home/ziad/.gradle/caches/8.9/transforms/329a8d622b3884835bb343bcc20ec112/transformed/lifecycle-livedata-2.7.0/res
+com.example.api_app-jetified-savedstate-1.2.1-5 /home/ziad/.gradle/caches/8.9/transforms/48a13a66dcd272da7079e9b4e34c89c7/transformed/jetified-savedstate-1.2.1/res
+com.example.api_app-jetified-window-1.2.0-6 /home/ziad/.gradle/caches/8.9/transforms/4fbbe14e8e5d771a43e5d87b5cbf2a22/transformed/jetified-window-1.2.0/res
+com.example.api_app-jetified-core-1.0.0-7 /home/ziad/.gradle/caches/8.9/transforms/678845f52ee37e9e2ad884a1b29a92d1/transformed/jetified-core-1.0.0/res
+com.example.api_app-core-runtime-2.2.0-8 /home/ziad/.gradle/caches/8.9/transforms/6d4f91e3746b05000158b610be7284d5/transformed/core-runtime-2.2.0/res
+com.example.api_app-lifecycle-livedata-core-2.7.0-9 /home/ziad/.gradle/caches/8.9/transforms/71c4bbe08403390e3bdccd76aa912b66/transformed/lifecycle-livedata-core-2.7.0/res
+com.example.api_app-jetified-profileinstaller-1.3.1-10 /home/ziad/.gradle/caches/8.9/transforms/7a35f638e68a0e8d592cb83ba464b4e5/transformed/jetified-profileinstaller-1.3.1/res
+com.example.api_app-core-1.13.1-11 /home/ziad/.gradle/caches/8.9/transforms/91beb0aba162cd1a4bb22723a8f144a4/transformed/core-1.13.1/res
+com.example.api_app-jetified-core-ktx-1.13.1-12 /home/ziad/.gradle/caches/8.9/transforms/9585ede265d336769286faf5d7dd0444/transformed/jetified-core-ktx-1.13.1/res
+com.example.api_app-jetified-lifecycle-viewmodel-savedstate-2.7.0-13 /home/ziad/.gradle/caches/8.9/transforms/965014a9a27d5ec5c3e3d1f031659a8a/transformed/jetified-lifecycle-viewmodel-savedstate-2.7.0/res
+com.example.api_app-lifecycle-viewmodel-2.7.0-14 /home/ziad/.gradle/caches/8.9/transforms/9f24bb50a7c752c6dacc845660ae1b24/transformed/lifecycle-viewmodel-2.7.0/res
+com.example.api_app-jetified-lifecycle-process-2.7.0-15 /home/ziad/.gradle/caches/8.9/transforms/a89f51e85840ca474a2ad743b2a43177/transformed/jetified-lifecycle-process-2.7.0/res
+com.example.api_app-jetified-annotation-experimental-1.4.0-16 /home/ziad/.gradle/caches/8.9/transforms/b173f209ffb9bc1b1edd009342da053f/transformed/jetified-annotation-experimental-1.4.0/res
+com.example.api_app-jetified-startup-runtime-1.1.1-17 /home/ziad/.gradle/caches/8.9/transforms/b9b2cff5b4957d46b96612f4958b7262/transformed/jetified-startup-runtime-1.1.1/res
+com.example.api_app-jetified-window-java-1.2.0-18 /home/ziad/.gradle/caches/8.9/transforms/f21c051dcd9cd61e92213ae08f2f5017/transformed/jetified-window-java-1.2.0/res
+com.example.api_app-jetified-tracing-1.2.0-19 /home/ziad/.gradle/caches/8.9/transforms/f9ce32bab108d45ea63056b067e16ae2/transformed/jetified-tracing-1.2.0/res
+com.example.api_app-debug-20 /home/ziad/Ziad's Stuff/Coding/Dart - Flutter/Flutter_Diploma/Flutter Projects/app4_api/api_app/android/app/src/debug/res
+com.example.api_app-main-21 /home/ziad/Ziad's Stuff/Coding/Dart - Flutter/Flutter_Diploma/Flutter Projects/app4_api/api_app/android/app/src/main/res
+com.example.api_app-pngs-22 /home/ziad/Ziad's Stuff/Coding/Dart - Flutter/Flutter_Diploma/Flutter Projects/app4_api/api_app/build/app/generated/res/pngs/debug
+com.example.api_app-resValues-23 /home/ziad/Ziad's Stuff/Coding/Dart - Flutter/Flutter_Diploma/Flutter Projects/app4_api/api_app/build/app/generated/res/resValues/debug
+com.example.api_app-packageDebugResources-24 /home/ziad/Ziad's Stuff/Coding/Dart - Flutter/Flutter_Diploma/Flutter Projects/app4_api/api_app/build/app/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.example.api_app-packageDebugResources-25 /home/ziad/Ziad's Stuff/Coding/Dart - Flutter/Flutter_Diploma/Flutter Projects/app4_api/api_app/build/app/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.example.api_app-merged_res-26 /home/ziad/Ziad's Stuff/Coding/Dart - Flutter/Flutter_Diploma/Flutter Projects/app4_api/api_app/build/app/intermediates/merged_res/debug
